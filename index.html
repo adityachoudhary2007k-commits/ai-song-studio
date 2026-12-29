@@ -1,0 +1,103 @@
+
+<!DOCTYPE html>
+<html lang="hi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>AI Song Studio</title>
+<style>
+body {
+  margin:0;
+  padding:20px;
+  font-family:Arial;
+  background:#101027;
+  color:white;
+}
+.container {
+  max-width:500px;
+  margin:auto;
+}
+h1 {
+  text-align:center;
+  color:#c7a5ff;
+}
+p {text-align:center;color:#ccc}
+label {display:block;margin-top:18px}
+input,textarea,select {
+  width:100%;
+  box-sizing:border-box;
+  padding:13px;
+  margin-top:8px;
+  border:1px solid #777;
+  border-radius:9px;
+  background:#242442;
+  color:white;
+}
+textarea {height:120px}
+button {
+  width:100%;
+  padding:16px;
+  margin-top:22px;
+  border:0;
+  border-radius:10px;
+  background:#a855f7;
+  color:white;
+  font-size:18px;
+  font-weight:bold;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>🎵 AI SONG STUDIO</h1>
+<p>अपना खुद का गाना बनाइए</p>
+
+<label>गाने का नाम</label>
+<input id="name" placeholder="गाने का नाम लिखें">
+
+<label>अपने Lyrics डालें</label>
+<textarea id="lyrics" placeholder="यहाँ गाने के बोल लिखें"></textarea>
+
+<label>गाने का प्रकार</label>
+<select id="type">
+<option>Hindi</option>
+<option>Haryanvi</option>
+<option>Punjabi</option>
+<option>Rap</option>
+<option>Sad</option>
+<option>Love</option>
+</select>
+
+<label>आवाज चुनें</label>
+<select id="voice">
+<option>Male Voice</option>
+<option>Female Voice</option>
+</select>
+
+<label>Music Style</label>
+<select id="music">
+<option>Pop</option>
+<option>Hip Hop</option>
+<option>Desi Beat</option>
+<option>Romantic</option>
+<option>Rock</option>
+</select>
+
+<button onclick="generate()">🎵 Generate Song</button>
+<p id="result"></p>
+</div>
+
+<script>
+function generate() {
+ const name=document.getElementById("name").value;
+ const lyrics=document.getElementById("lyrics").value;
+ if(!name || !lyrics) {
+ alert("गाने का नाम और Lyrics डालें");
+ return;
+ }
+ document.getElementById("result").innerText =
+ "आपकी जानकारी तैयार है। AI Music सेवा जोड़ना अभी बाकी है।";
+}
+</script>
+</body>
+</html>
